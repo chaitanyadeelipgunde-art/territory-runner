@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Territory Runner",
+    "slug": "territory-runner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0E1A"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.territoryrunner.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Territory Runner needs your location to track your run and capture territory.",
+        "NSLocationAlwaysUsageDescription": "Territory Runner uses your location in the background to continue tracking your run.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Territory Runner needs location access to track runs and capture territory."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0A0E1A"
+      },
+      "package": "com.territoryrunner.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Territory Runner to use your location to track runs and capture territory."
+        }
+      ]
+    ]
+  }
+}
